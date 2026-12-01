@@ -22,6 +22,8 @@ In particular, this repository must not invent a Mira-specific replacement for M
 
 See [docs/phase-4-platform-sdk-draft.md](docs/phase-4-platform-sdk-draft.md).
 
+Supplementary design input: [First-party cloud MCP shared logic inventory (Who You / Guanlan)](docs/phase-4-cloud-mcp-common-logic.md). This records server-side candidates and unresolved scope; it does not approve an expansion of the SDK contract.
+
 ## Repository state
 
 - documentation only;
