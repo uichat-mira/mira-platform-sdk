@@ -4,7 +4,7 @@ Read the current `uichat-mira/.github@main/AGENTS.md` before any engineering act
 
 ## Repository status
 
-This repository currently records **Mira Phase 4 exploration drafts** for a possible shared Mira Platform SDK.
+This repository currently records **Mira Phase 4 exploration drafts** for a shared Mira standard application development kit.
 
 It is intentionally documentation-only at this stage.
 
@@ -19,9 +19,11 @@ It is intentionally documentation-only at this stage.
 Use this repository to capture and refine:
 
 - repeated integration pain observed across Mira products;
-- candidate responsibility boundaries for a shared platform client layer;
-- the boundary between Mira-specific platform integration and standard protocols such as MCP;
+- shared client-side and service-side application infrastructure, including official MCP SDK integration and complete instance/credential lifecycle;
+- the boundary between integrating official standard-protocol SDKs (such as MCP) and reimplementing protocols;
 - open questions, risks, and evidence needed before implementation is authorized.
+
+The current design direction is owned by [the main Phase 4 draft](docs/phase-4-platform-sdk-draft.md). Investigation records support it without creating a second normative contract.
 
 Prefer evidence from current Cloud Auth, Mira Mobile, Mira Desktop, Who You, Guanlan, and other actual consumers over hypothetical framework design.
 
